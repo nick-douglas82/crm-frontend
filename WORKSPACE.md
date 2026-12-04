@@ -33,7 +33,7 @@ cp .env.example .env
 Add the GitHub OAuth application credentials to `.env`. Set its callback URL to:
 
 ```text
-http://localhost:3000/api/auth/callback/github
+http://localhost:3001/api/auth/callback/github
 ```
 
 Generate a local Better Auth secret (for example with `openssl rand -base64 32`) and put it in `BETTER_AUTH_SECRET`. Set `ALLOWED_GITHUB_ACCOUNT` to the GitHub username allowed to sign in.
@@ -49,7 +49,7 @@ docker compose up --build
 Services:
 
 - Frontend: http://localhost:5174
-- API: http://localhost:3000
+- API: http://localhost:3001
 - PostgreSQL: localhost:5433
 
 The API waits for PostgreSQL to become healthy, pushes the Drizzle schema to the local development database, then starts the Hono development server. Source directories are bind-mounted for live development. Dependencies and database data are kept in named Docker volumes.
