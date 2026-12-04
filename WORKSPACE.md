@@ -52,7 +52,7 @@ Services:
 - API: http://localhost:3000
 - PostgreSQL: localhost:5432
 
-The API waits for PostgreSQL to become healthy, applies committed Drizzle migrations, then starts the Hono development server. Source directories are bind-mounted for live development. Dependencies and database data are kept in named Docker volumes.
+The API waits for PostgreSQL to become healthy, pushes the Drizzle schema to the local development database, then starts the Hono development server. Source directories are bind-mounted for live development. Dependencies and database data are kept in named Docker volumes.
 
 Stop the services with `docker compose down`. To also remove the local database and dependency volumes, use `docker compose down --volumes`.
 
