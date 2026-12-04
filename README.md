@@ -2,13 +2,11 @@
 
 React and Vite frontend for the CRM.
 
-This repository contains the frontend application only. It is kept separate from `crm-api`. The local development workspace runs both applications and PostgreSQL through Docker Compose from a parent directory.
+This repository contains the frontend application only. It is kept separate from `crm-api`. The local development workspace runs the frontend, API and PostgreSQL through Docker Compose defined in this repository. Clone `crm-api` alongside this repository; see [WORKSPACE.md](./WORKSPACE.md) for setup instructions.
 
 The initial setup deliberately contains no screens, components, styling or CRM functionality.
 
 ## Development
-
-The frontend is intended to run in the workspace Docker Compose setup.
 
 - Vite development server: `http://localhost:5173`
 - API requests: use the `/api` path
