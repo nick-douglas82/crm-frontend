@@ -28,13 +28,13 @@ services:
       PORT: 3000
       DATABASE_URL: postgresql://${POSTGRES_USER:-crm}:${POSTGRES_PASSWORD:-crm_local_password}@postgres:5432/${POSTGRES_DB:-crm}
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?Set BETTER_AUTH_SECRET in .env}
-      BETTER_AUTH_URL: http://localhost:3000
+      BETTER_AUTH_URL: http://localhost:3001
       FRONTEND_URL: http://localhost:5174
       GITHUB_CLIENT_ID: ${GITHUB_CLIENT_ID:?Set GITHUB_CLIENT_ID in .env}
       GITHUB_CLIENT_SECRET: ${GITHUB_CLIENT_SECRET:?Set GITHUB_CLIENT_SECRET in .env}
       ALLOWED_GITHUB_ACCOUNT: ${ALLOWED_GITHUB_ACCOUNT:?Set ALLOWED_GITHUB_ACCOUNT in .env}
     ports:
-      - "3000:3000"
+      - "3001:3000"
     volumes:
       - ../crm-api:/app
       - api_node_modules:/app/node_modules
