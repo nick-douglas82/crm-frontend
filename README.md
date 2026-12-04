@@ -8,7 +8,7 @@ The initial setup deliberately contains no screens, components, styling or CRM f
 
 ## Development
 
-- Vite development server: `http://localhost:5173`
+- Vite development server (Docker): `http://localhost:5174`
 - API requests: use the `/api` path
 - Vite proxies `/api` requests to the API service
 
