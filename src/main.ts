@@ -8,5 +8,5 @@ if (!rootElement) {
 }
 
 createRoot(rootElement).render(
-  createElement('main', null, createElement('h1', null, 'CRM frontend is running')),
+  createElement('main', null, createElement('h1', null, 'CRM frontend is running — live update confirmed')),
 )
